@@ -1,0 +1,22 @@
+- General Logging (There are better general loggers like QLog, KLog, CQRLog)
+- 10 10 Fall CW
+- 10 10 Spring CW
+- 10 10 Summer Phone
+- 10 10 Winter Phone
+- ARRL DX CW
+- ARRL DX SSB
+- ARRL Field Day
+- ARRL Sweepstakes CW
+- ARRL Sweepstakes SSB
+- CQ WPX CW
+- CQ WPX SSB
+- CQ World Wide CW
+- CQ World Wide SSB
+- CWOps CWT
+- IARU HF
+- Japan International DX CW
+- Japan International DX SSB
+- NAQP CW
+- NAQP SSB
+- RAC Canada Day
+- Winter Field Day
