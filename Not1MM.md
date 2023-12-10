@@ -1,7 +1,3 @@
-The worlds #1 unfinished contest logger <sup>*According to my daughter Corinna.<sup>
-
-![logo](https://github.com/mbridak/not1mm/raw/master/not1mm/data/k6gte.not1mm.svg)
-
 ## What and why is Not1MM
 
 Not1MM's interface is a blatant ripoff of N1MM.
@@ -20,14 +16,6 @@ While I'm not watching TV, Right vs Left political 'News' programs, mind numbing
 The current state is "**BETA**". I've used it for a few contests, and was able to work contacts and submit a cabrillo at the end. I'm not a "Contester". So I'll add contests as/if I work them. I'm only one guy, so if you see a bug let me know. I don't do much of any Data or RTTY operating. This is why you don't see RTTY in the list of working contests. The Lord helps those who burn people at the... I mean who help themselves. Feel free to fill in that hole with a pull request.
 
 ![main screen](https://github.com/mbridak/not1mm/raw/master/pic/main.png)
-
-## Our Code Contributors ✨
-
-I wish to thank those who've contributed to the project.
-
-<a href="https://github.com/mbridak/not1mm/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=mbridak/not1mm" />
-</a>
 
 ## List of should be working contests
 
@@ -53,14 +41,6 @@ I wish to thank those who've contributed to the project.
 - NAQP SSB
 - RAC Canada Day
 - Winter Field Day
-
-## Recent Changes
-
-- [23-12-5] Removed deprecated datetime.utcnow()
-- [23-12-4] Moved get_points to plugin_common, fixing crash.
-- [23-12-3] Initial WFD plugin.
-
-See [CHANGELOG.md](CHANGELOG.md) for prior changes.
 
 ## Installing from PyPi
 
