@@ -16,5 +16,3 @@ While I'm not watching TV, Right vs Left political 'News' programs, mind numbing
 The current state is "**BETA**". I've used it for a few contests, and was able to work contacts and submit a cabrillo at the end. I'm not a "Contester". So I'll add contests as/if I work them. I'm only one guy, so if you see a bug let me know. I don't do much of any Data or RTTY operating. This is why you don't see RTTY in the list of working contests. The Lord helps those who burn people at the... I mean who help themselves. Feel free to fill in that hole with a pull request.
 
 ![main screen](https://github.com/mbridak/not1mm/raw/master/pic/main.png)
-
-[Working Contests](https://github.com/mbridak/not1mm/wiki/List-of-should-be-working-contests)
