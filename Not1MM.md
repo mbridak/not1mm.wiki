@@ -1,5 +1,3 @@
-# Not1MM
-
 The worlds #1 unfinished contest logger <sup>*According to my daughter Corinna.<sup>
 
 ![logo](https://github.com/mbridak/not1mm/raw/master/not1mm/data/k6gte.not1mm.svg)
