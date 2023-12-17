@@ -24,6 +24,7 @@ The current state is "**BETA**". I've used it for a few contests, and was able t
 - 10 10 Spring CW
 - 10 10 Summer Phone
 - 10 10 Winter Phone
+- ARRL 10M
 - ARRL DX CW
 - ARRL DX SSB
 - ARRL Field Day
