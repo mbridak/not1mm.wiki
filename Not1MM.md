@@ -249,6 +249,12 @@ Work has started on N1MM udp packets. So far just RadioInfo, contactinfo, contac
 
 When entering IP and Ports, enter them with a colon ':' between them. You can enter multiple pairs on the same line if separated by a space ' '.
 
+### Bands
+
+You can define which bands appear in the main window. Those with checkmarks will appear. Those without will not.
+
+![Bands Configuration Screen](https://github.com/mbridak/not1mm/raw/master/pic/configure_bands.png)
+
 ## Sending CW
 
 Other than sending CW by hand, you can also send predefined CW text messages by pressing F1 - F12. See next section on Editing macro keys. If you need to send something freeform, you can press CTRL-SHIFT-K, this will expose an entry field at the bottom of the window which you can type directly into. When you're done you can either press CTRL-SHIFT-K again, or press the Enter Key to close the field.
