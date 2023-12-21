@@ -30,6 +30,9 @@ The current state is "**BETA**". I've used it for a few contests, and was able t
 - ARRL Field Day
 - ARRL Sweepstakes CW
 - ARRL Sweepstakes SSB
+- ARRL VHF January
+- ARRL VHF June
+- ARRL VHF September
 - CQ WPX CW
 - CQ WPX SSB
 - CQ World Wide CW
